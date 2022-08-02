@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du bot discord Alfare.
+# Les commandes du bot discord Alfare.
 
 Alfare a pour but d'aider un maximum les utilisateurs de discord que ce soit les membres ou le staff des serveurs.
 
